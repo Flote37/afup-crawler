@@ -1,0 +1,16 @@
+{
+    "name": "afup/php-crawler",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+        "AFUP\\PhpCrawler\\": "src/"
+        }
+    },
+    "require": {
+        "spatie/crawler": "^9.3",
+        "imangazaliev/didom": "2.0.1"
+    },
+    "require-dev": {
+        "php-parallel-lint/php-parallel-lint": "^1.4"
+    }
+}
